@@ -1,0 +1,15 @@
+streamlit>=1.50
+PyMuPDF>=1.24
+pytesseract>=0.3.10
+Pillow>=10.0
+anthropic>=0.40
+openai>=1.50
+azure-cognitiveservices-speech>=1.38
+SpeechRecognition>=3.10.4
+gTTS>=2.5
+deep-translator>=1.11
+pronouncing>=0.2.0
+wordfreq>=3.1
+python-dotenv>=1.0
+numpy>=1.24
+pandas>=2.0
